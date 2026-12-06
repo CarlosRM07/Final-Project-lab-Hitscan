@@ -3,24 +3,51 @@ import random
 import time
 import math
 
-class aim():
+class Target():
     
-    def __init__(self, screen_res):
-        self.screen_res = screen_res
+    def __init__(self, x, y):
+        Max_size = 30
+        color = "red"
+        second_color  = "white"
+
+        self.x = x
+        self.y = y
+        self.size = self.max_size
+
+    def draw(self, screen):
+        pygame.draw.circle(screen, self.color,
+                           (self.x, self.y), self.size)
+
+        pygame.draw.circle(screen, self.color,
+                           (self.x, self.y), self.size * 0.7)
+
+        pygame.draw.circle(screen, self.color,
+                           (self.x, self.y), self.size * 0.4)
+    
+
+
+
 
 def main():
     pygame.init()
     pygame.display.set_caption("Hitscan")
-    clock = pygame.time.Clock()
-    dt = 0 
+
     resolution = (1920, 1080)
     screen = pygame.display.set_mode(resolution)
-    Aim = aim(resolution)
+
     running = True
+
     while running:
+# Event Loop
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
-    pygame.quit
-    if __name__ == "__main__":
-        main()
+
+# Rander and Display
+    screen.fill((0, 0, 0))
+    pygame.display.flip()
+    
+    pygame.quit()
+
+if __name__ == "__main__":
+    main()
