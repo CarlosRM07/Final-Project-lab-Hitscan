@@ -6,9 +6,9 @@ import math
 class Target():
     
     def __init__(self, x, y):
-        Max_size = 30
-        color = "red"
-        second_color  = "white"
+        self.max_size = 30
+        self.color = "red"
+        self.second_color  = "white"
 
         self.x = x
         self.y = y
