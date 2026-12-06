@@ -36,7 +36,8 @@ def main():
     screen = pygame.display.set_mode(resolution)
 
     target = Target(960, 540)
-
+    targets = []
+    
     running = True
 
     while running:
