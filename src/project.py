@@ -18,14 +18,14 @@ class Target():
         pygame.draw.circle(screen, self.color,
                            (self.x, self.y), self.size)
 
-        pygame.draw.circle(screen, self.color,
-                           (self.x, self.y), self.size * 0.7)
+        pygame.draw.circle(screen, self.second_color,
+                           (self.x, self.y), self.size * 0.8)
 
         pygame.draw.circle(screen, self.color,
+                           (self.x, self.y), self.size * 0.6)
+
+        pygame.draw.circle(screen, self.second_color,
                            (self.x, self.y), self.size * 0.4)
-    
-
-
 
 
 def main():
