@@ -35,6 +35,8 @@ def main():
     resolution = (1920, 1080)
     screen = pygame.display.set_mode(resolution)
 
+    target = Target(960, 540)
+
     running = True
 
     while running:
@@ -44,8 +46,9 @@ def main():
                 running = False
 
 # Rander and Display
-    screen.fill((0, 0, 0))
-    pygame.display.flip()
+        screen.fill((0, 0, 0))
+        target.draw(screen)
+        pygame.display.flip()
     
     pygame.quit()
 
