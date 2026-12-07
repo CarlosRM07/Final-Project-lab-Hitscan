@@ -43,12 +43,25 @@ class Aim():
                 self.target_padding, self.screen_res[0] - self.target_padding)
             y = random.randint(
                 self.target_padding, self.screen_res[1] - self.target_padding)
-            self.targets.append(Target(x, y))    
+            self.targets.append(Target(x, y))
+    
+    def spawn_targets(self):
+        x = random.randint(
+            self.target_padding,
+            self.screen_res[0] - self.target_padding
+        )
+        y = random.randint(
+            self.target_padding,
+            self.screen_res[1] - self.target_padding
+        )
+
+        self.targets.append(Target(x, y))
 
     def click(self, x, y ):
         for target in self.targets:
             if target.collide(x, y):
                 self.targets.remove(target)
+                self.spawn_targets()
                 break
 
     def draw(self, screen):
