@@ -41,6 +41,10 @@ class Aim():
                 self.target_padding, self.screen_res[1] - self.target_padding)
             self.targets.append(Target(x, y))    
 
+    def collide(self, x, y):
+        dis = math.sqrt((x - self.x)**2 + (y - self.y)**2)
+        return dis <= self.size
+
     def draw(self, screen):
         for target in self.targets:
             target.draw(screen)
@@ -63,7 +67,6 @@ def main():
         screen.fill((0, 0, 0))
         aim.draw(screen)
         pygame.display.flip()
-        
     pygame.quit()
 
 if __name__ == "__main__":
