@@ -159,7 +159,7 @@ def main():
             game_time.draw(screen)
         
         else:
-            restart_button = pygame.rect(810, 700, 300, 80)
+            restart_button = pygame.Rect(810, 700, 300, 80)
             pygame.draw.rect(screen, (114, 47, 55), restart_button)
             
             game_over_font = pygame.font.Font("fonts/BlackOpsOne-Regular.ttf", 100)
