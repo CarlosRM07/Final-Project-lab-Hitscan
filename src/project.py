@@ -77,6 +77,7 @@ class Score():
         self.score = 0
         self.shots = 0
         self.accuracy = 0
+        self.font = pygame.font.Font("fonts/BlackOpsOne-Regular.ttf", 36)
 
     def shot(self):
         self.shots += 1
