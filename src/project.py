@@ -98,7 +98,7 @@ class Score():
             f"Accuracy: {int(self.accuracy)}%", True, (255, 255, 255)
         )
 
-        screen.blit(accuracy_text, (300, 20))
+        screen.blit(accuracy_text, (1600, 20))
         screen.blit(score_text, (30, 20))
 
 def main():
