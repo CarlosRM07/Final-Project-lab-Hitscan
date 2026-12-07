@@ -39,12 +39,12 @@ def main():
     target_padding = 30
     targets = []
 
-    x = random.randint(target_padding, resolution[0] - target_padding)
-    y = random.randint(target_padding, resolution[1] - target_padding)
-    targets.append(Target(x, y))
+    while len(targets) < max_targets:
+        x = random.randint(target_padding, resolution[0] - target_padding)
+        y = random.randint(target_padding, resolution[1] - target_padding)
+        targets.append(Target(x, y))
 
     running = True
-
     while running:
 # Event Loop
         for event in pygame.event.get():
