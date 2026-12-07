@@ -14,6 +14,10 @@ class Target():
         self.y = y
         self.size = self.max_size
 
+    def collide(self, x, y):
+        dis = math.sqrt((x - self.x)**2 + (y - self.y)**2)
+        return dis <= self.size
+
     def draw(self, screen):
         pygame.draw.circle(screen, self.color,
                            (self.x, self.y), self.size)
@@ -41,9 +45,6 @@ class Aim():
                 self.target_padding, self.screen_res[1] - self.target_padding)
             self.targets.append(Target(x, y))    
 
-    def collide(self, x, y):
-        dis = math.sqrt((x - self.x)**2 + (y - self.y)**2)
-        return dis <= self.size
 
     def draw(self, screen):
         for target in self.targets:
