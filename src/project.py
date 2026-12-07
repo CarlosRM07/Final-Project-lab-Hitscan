@@ -46,16 +46,13 @@ def main():
 
     running = True
     while running:
-# Event Loop
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
 
-# Rander and Display
         screen.fill((0, 0, 0))
         for target in targets:
             target.draw(screen)
-
         pygame.display.flip()
     
     pygame.quit()
