@@ -80,7 +80,6 @@ class Score():
 
     def shot(self):
         self.shots += 1
-        self.calculate_accuracy()
 
     def add_score(self):
         self.score += 1
@@ -109,6 +108,7 @@ def main():
                 score.shot()
                 if aim.click(x, y):
                     score.add_score()
+                score.calculate_accuracy()
 
         screen.fill((0, 0, 0))
         hud_height = 80
