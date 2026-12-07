@@ -91,6 +91,7 @@ def main():
     resolution = (1920, 1080)
     screen = pygame.display.set_mode(resolution)
     aim = Aim(resolution)
+    score = Score()
 
     running = True
     while running:
@@ -98,9 +99,11 @@ def main():
             if event.type == pygame.QUIT:
                 running = False
 
-            if event.type == pygame.MOUSEBUTTONDOWN:
+            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
                 x, y = pygame.mouse.get_pos()
-                aim.click(x, y)
+                score.shot()
+                if aim.click(x, y):
+                    score.add_score()
 
         screen.fill((0, 0, 0))
         hud_height = 80
