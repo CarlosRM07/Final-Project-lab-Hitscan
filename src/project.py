@@ -73,6 +73,8 @@ class Aim():
 class Score():
     def __init__(self):
         self.score = 0
+        self.shots = 0
+        self.accuracy = 0
 
 def main():
     pygame.init()
