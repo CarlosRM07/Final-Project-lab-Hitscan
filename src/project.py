@@ -80,6 +80,7 @@ class Score():
 
     def shot(self):
         self.shots += 1
+        self.calculate_accuracy()
 
     def add_score(self):
         self.score += 1
