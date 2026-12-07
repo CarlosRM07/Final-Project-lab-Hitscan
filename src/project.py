@@ -70,6 +70,10 @@ def main():
             if event.type == pygame.QUIT:
                 running = False
 
+            if event.type == pygame.MOUSEBUTTONDOWN:
+                x, y = pygame.mouse.get_pos()
+                aim.click(x, y)
+
         screen.fill((0, 0, 0))
         aim.draw(screen)
         pygame.display.flip()
