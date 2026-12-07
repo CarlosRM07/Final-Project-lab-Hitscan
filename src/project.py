@@ -101,6 +101,12 @@ class Score():
         screen.blit(accuracy_text, (1600, 20))
         screen.blit(score_text, (30, 20))
 
+class Time():
+    def __init__(self, duration):
+        self.duration = duration
+        self.start_time = time.time()
+        self.remaining = duration
+
 def main():
     pygame.init()
     pygame.display.set_caption("Hitscan")
