@@ -150,12 +150,17 @@ def main():
 
 
         screen.fill((0, 0, 0))
-        hud_height = 80
-        hud_color = (114, 47, 55)
-        pygame.draw.rect(screen, hud_color, (0, 0, resolution[0], hud_height))
-        aim.draw(screen)
-        score.draw(screen)
-        game_time.draw(screen)
+        if not game_over:
+            hud_height = 80
+            hud_color = (114, 47, 55)
+            pygame.draw.rect(screen, hud_color, (0, 0, resolution[0], hud_height))
+            aim.draw(screen)
+            score.draw(screen)
+            game_time.draw(screen)
+        
+        else:
+            pass
+    
         pygame.display.flip()
     pygame.quit()
 
