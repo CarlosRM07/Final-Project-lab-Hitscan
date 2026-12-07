@@ -94,7 +94,7 @@ def main():
         hud_height = 80
         hud_color = (114, 47, 55)
         text_color = (255, 255, 255)
-        pygame.draw.rect(screen, hud_color(0, 0, resolution[0], hud_height))
+        pygame.draw.rect(screen, hud_color, (0, 0, resolution[0], hud_height))
         aim.draw(screen)
         pygame.display.flip()
     pygame.quit()
