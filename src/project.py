@@ -64,7 +64,9 @@ class Aim():
             if target.collide(x, y):
                 self.targets.remove(target)
                 self.spawn_targets()
-                break
+                return True 
+
+        return False
 
     def draw(self, screen):
         for target in self.targets:
