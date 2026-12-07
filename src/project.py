@@ -76,6 +76,12 @@ class Score():
         self.shots = 0
         self.accuracy = 0
 
+    def shot(self):
+        self.shots += 1
+
+    def add_score(self):
+        self.score += 1
+
 def main():
     pygame.init()
     pygame.display.set_caption("Hitscan")
