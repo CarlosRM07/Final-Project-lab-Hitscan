@@ -70,7 +70,7 @@ class Aim():
         for target in self.targets:
             target.draw(screen)
 
-class score():
+class Score():
     def __init__(self):
         self.score = 0
 
