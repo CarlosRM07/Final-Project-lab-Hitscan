@@ -119,6 +119,7 @@ def main():
     screen = pygame.display.set_mode(resolution)
     aim = Aim(resolution)
     score = Score()
+    game_time = Time(60)
 
     running = True
     while running:
@@ -132,6 +133,9 @@ def main():
                 if aim.click(x, y):
                     score.add_score()
                 score.calculate_accuracy()
+        
+        game_time.update()
+        print(round(game_time.remaining))
 
         screen.fill((0, 0, 0))
         hud_height = 80
