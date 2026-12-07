@@ -159,19 +159,27 @@ def main():
             game_time.draw(screen)
         
         else:
+            restart_button = pygame.rect(810, 700, 300, 80)
+            pygame.draw.rect(screen, (114, 47, 55), restart_button)
+            
             game_over_font = pygame.font.Font("fonts/BlackOpsOne-Regular.ttf", 100)
             result_font = pygame.font.Font("fonts/BlackOpsOne-Regular.ttf", 45)
+            restart_font = pygame.font.Font("fonts/BlackOpsOne-Regular.ttf", 40)
             
             game_over_text = game_over_font.render(
             "GAME OVER", True, (255, 255, 255)
             )
-            final_score__text = result_font.render(
+            final_score_text = result_font.render(
             f"Final Score: {score.score}", True, (255, 255, 255)
             )
             finall_accuracy_text = result_font.render(
             f"Final Accuracy: {round(score.accuracy)}%", True, (255, 255, 255)
             )
-            screen.blit(final_score__text, (750, 500))
+            restart_text = restart_font.render(
+            "RESTART", True, (255, 255, 255)
+            )
+            screen.blit(restart_text, (865, 715))
+            screen.blit(final_score_text, (750, 500))
             screen.blit(finall_accuracy_text, (750, 570))
             screen.blit(game_over_text, (650,350))
 
