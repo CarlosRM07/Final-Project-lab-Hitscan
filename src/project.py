@@ -45,6 +45,11 @@ class Aim():
                 self.target_padding, self.screen_res[1] - self.target_padding)
             self.targets.append(Target(x, y))    
 
+    def click(self, x, y ):
+        for target in self.targets:
+            if target.collide(x, y):
+                self.targets.remove(target)
+                break
 
     def draw(self, screen):
         for target in self.targets:
