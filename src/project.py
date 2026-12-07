@@ -35,9 +35,14 @@ def main():
     resolution = (1920, 1080)
     screen = pygame.display.set_mode(resolution)
 
-    target = Target(960, 540)
+    max_targets = 4
+    target_padding = 30
     targets = []
-    
+
+    x = random.randint(target_padding, resolution[0] - target_padding)
+    y = random.randint(target_padding, resolution[1] - target_padding)
+    targets.append(Target(x, y))
+
     running = True
 
     while running:
@@ -48,7 +53,9 @@ def main():
 
 # Rander and Display
         screen.fill((0, 0, 0))
-        target.draw(screen)
+        for target in targets:
+            target.draw(screen)
+
         pygame.display.flip()
     
     pygame.quit()
