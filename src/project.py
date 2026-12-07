@@ -106,10 +106,18 @@ class Time():
         self.duration = duration
         self.start_time = time.time()
         self.remaining = duration
+        self.font = pygame.font.Font("fonts/BlackOpsOne-Regular.ttf", 36)
 
     def update(self):
         elapsed = time.time() - self.start_time
         self.remaining = max(0, self.duration - elapsed)
+
+    def draw(self, screen):
+        time_text = self.font.render(
+            f"time: {round(self.remaining)}", True, (255, 255, 255)
+        )
+
+        screen.blit(time_text, (850, 20))
 
 def main():
     pygame.init()
@@ -135,7 +143,6 @@ def main():
                 score.calculate_accuracy()
         
         game_time.update()
-        print(round(game_time.remaining))
 
         screen.fill((0, 0, 0))
         hud_height = 80
@@ -143,6 +150,7 @@ def main():
         pygame.draw.rect(screen, hud_color, (0, 0, resolution[0], hud_height))
         aim.draw(screen)
         score.draw(screen)
+        game_time.draw(screen)
         pygame.display.flip()
     pygame.quit()
 
