@@ -91,7 +91,7 @@ class Score():
 
     def draw(self, screen):
         score_text = self.font.render(
-            f"Score:{self.score}", True, (255, 255, 255)
+            f"Score: {self.score}", True, (255, 255, 255)
         )
         screen.blit(score_text, (30, 20))
 
