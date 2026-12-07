@@ -89,6 +89,12 @@ class Score():
         if self.shots > 0:
             self.accuracy = (self.score / self.shots) * 100
 
+    def draw(self, screen):
+        score_text = self.font.render(
+            f"Score:{self.score}", True, (255, 255, 255)
+        )
+        screen.blit(score_text, (30, 20))
+
 def main():
     pygame.init()
     pygame.display.set_caption("Hitscan")
