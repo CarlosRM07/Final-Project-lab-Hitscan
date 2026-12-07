@@ -84,7 +84,7 @@ class Score():
     def add_score(self):
         self.score += 1
 
-    def calculated_accuracy(self):
+    def calculate_accuracy(self):
         if self.shots > 0:
             self.accuracy = (self.score / self.shots) * 100
 
