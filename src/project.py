@@ -93,6 +93,12 @@ class Score():
         score_text = self.font.render(
             f"Score: {self.score}", True, (255, 255, 255)
         )
+
+        accuracy_text = self.font.render(
+            f"Accuracy: {int(self.accuracy)}%", True, (255, 255, 255)
+        )
+
+        screen.blit(accuracy_text, (300, 20))
         screen.blit(score_text, (30, 20))
 
 def main():
