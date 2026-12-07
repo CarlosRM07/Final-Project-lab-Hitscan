@@ -68,6 +68,9 @@ class Aim():
         for target in self.targets:
             target.draw(screen)
 
+class score():
+    def __init__(self):
+        self.score = 0
 
 def main():
     pygame.init()
@@ -88,6 +91,10 @@ def main():
                 aim.click(x, y)
 
         screen.fill((0, 0, 0))
+        hud_height = 80
+        hud_color = (114, 47, 55)
+        text_color = (255, 255, 255)
+        pygame.draw.rect(screen, hud_color(0, 0, resolution[0], hud_height))
         aim.draw(screen)
         pygame.display.flip()
     pygame.quit()
