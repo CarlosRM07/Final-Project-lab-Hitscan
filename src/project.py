@@ -159,8 +159,22 @@ def main():
             game_time.draw(screen)
         
         else:
-            pass
-    
+            game_over_font = pygame.font.Font("fonts/BlackOpsOne-Regular.ttf", 100)
+            result_font = pygame.font.Font("fonts/BlackOpsOne-Regular.ttf", 45)
+            
+            game_over_text = game_over_font.render(
+            "GAME OVER", True, (255, 255, 255)
+            )
+            final_score__text = result_font.render(
+            f"Final Score: {score.score}", True, (255, 255, 255)
+            )
+            finall_accuracy_text = result_font.render(
+            f"Final Accuracy: {round(score.accuracy)}%", True, (255, 255, 255)
+            )
+            screen.blit(final_score__text, (750, 500))
+            screen.blit(finall_accuracy_text, (750, 570))
+            screen.blit(game_over_text, (650,350))
+
         pygame.display.flip()
     pygame.quit()
 
