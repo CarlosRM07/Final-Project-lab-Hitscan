@@ -27,6 +27,24 @@ class Target():
         pygame.draw.circle(screen, self.second_color,
                            (self.x, self.y), self.size * 0.4)
 
+class Aim():
+    def __init__(self, screen_res):
+        self.screen_res = screen_res
+        self.max_targets = 4
+        self.target_padding = 30
+        self.targets = []        
+    
+        while len(self.targets) < self.max_targets:
+            x = random.randint(
+                self.target_padding, self.screen_res[0] - self.target_padding)
+            y = random.randint(
+                self.target_padding, self.screen_res[1] - self.target_padding)
+            self.targets.append(Target(x, y))    
+
+    def draw(self, screen):
+        for target in self.targets:
+            target.draw(screen)
+
 
 def main():
     pygame.init()
@@ -34,15 +52,7 @@ def main():
 
     resolution = (1920, 1080)
     screen = pygame.display.set_mode(resolution)
-
-    max_targets = 4
-    target_padding = 30
-    targets = []
-
-    while len(targets) < max_targets:
-        x = random.randint(target_padding, resolution[0] - target_padding)
-        y = random.randint(target_padding, resolution[1] - target_padding)
-        targets.append(Target(x, y))
+    aim = Aim(resolution)
 
     running = True
     while running:
@@ -51,10 +61,9 @@ def main():
                 running = False
 
         screen.fill((0, 0, 0))
-        for target in targets:
-            target.draw(screen)
+        aim.draw(screen)
         pygame.display.flip()
-    
+        
     pygame.quit()
 
 if __name__ == "__main__":
