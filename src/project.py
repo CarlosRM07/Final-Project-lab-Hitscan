@@ -107,6 +107,10 @@ class Time():
         self.start_time = time.time()
         self.remaining = duration
 
+    def update(self):
+        elapsed = time.time() - self.start_time
+        self.remaining = max(0, self.duration - elapsed)
+
 def main():
     pygame.init()
     pygame.display.set_caption("Hitscan")
