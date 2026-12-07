@@ -127,7 +127,7 @@ def main():
     screen = pygame.display.set_mode(resolution)
     aim = Aim(resolution)
     score = Score()
-    game_time = Time(60)
+    game_time = Time(10)
 
     game_over = False
 
