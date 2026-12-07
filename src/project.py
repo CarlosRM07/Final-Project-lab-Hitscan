@@ -129,13 +129,15 @@ def main():
     score = Score()
     game_time = Time(60)
 
+    game_over = False
+
     running = True
     while running:
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
 
-            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1 and not game_over:
                 x, y = pygame.mouse.get_pos()
                 score.shot()
                 if aim.click(x, y):
@@ -143,6 +145,9 @@ def main():
                 score.calculate_accuracy()
         
         game_time.update()
+        if game_time.remaining <= 0:
+            game_over = True 
+
 
         screen.fill((0, 0, 0))
         hud_height = 80
