@@ -37,12 +37,14 @@ class Aim():
         self.max_targets = 4
         self.target_padding = 30
         self.targets = []        
-    
+        self.hud_height = 80
+
         while len(self.targets) < self.max_targets:
             x = random.randint(
                 self.target_padding, self.screen_res[0] - self.target_padding)
             y = random.randint(
-                self.target_padding, self.screen_res[1] - self.target_padding)
+                self.hud_height + self.target_padding, 
+                self.screen_res[1] - self.target_padding)
             self.targets.append(Target(x, y))
     
     def spawn_targets(self):
@@ -51,7 +53,7 @@ class Aim():
             self.screen_res[0] - self.target_padding
         )
         y = random.randint(
-            self.target_padding,
+            self.hud_height + self.target_padding, 
             self.screen_res[1] - self.target_padding
         )
 
