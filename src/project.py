@@ -29,8 +29,6 @@ class Target():
         rect = self.image.get_rect(center=(self.x, self.y))
         screen.blit(self.image, rect)
 
-
-
 class Aim():
     def __init__(self, screen_res):
         self.screen_res = screen_res
@@ -131,7 +129,7 @@ def main():
         os.path.dirname(__file__), "Hitscan_Logo_BW.png"
     )
     logo = pygame.image.load(logo_path).convert_alpha()
-    logo = pygame.transform.scale(logo, (180, 180))
+    logo = pygame.transform.scale(logo, (350, 350))
 
     aim = Aim(resolution)
     score = Score()
@@ -178,7 +176,7 @@ def main():
             game_time.draw(screen)
         
         else:
-            logo_rect = logo.get_rect(center=(960, 150))
+            logo_rect = logo.get_rect(center=(960, 170))
             screen.blit(logo, logo_rect)
             
             pygame.draw.rect(screen, (114, 47, 55), restart_button)
