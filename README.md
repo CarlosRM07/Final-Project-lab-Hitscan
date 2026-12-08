@@ -1,9 +1,9 @@
 # Final Project: Hitscan
 
 ## Repository
-[<Link to my project's public GitHub repository>](https://github.com/CarlosRM07/Final-Project-lab-Hitscan.git)
-[<Video Guiding Tutorial>](https://www.youtube.com/watch?v=s5r97DdKuKc&list=WL)
-[<Pygame Cursor>](https://www.pygame.org/docs/ref/cursors.html)
+- [<Link to my project's public GitHub repository>](https://github.com/CarlosRM07/Final-Project-lab-Hitscan.git)
+- VideoGuidingTutorial:(https://www.youtube.com/watch?v=s5r97DdKuKc&list=WL)
+- PygameCursor:(https://www.pygame.org/docs/ref/cursors.html)
 
 
 
