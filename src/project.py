@@ -14,7 +14,9 @@ class Target():
             os.path.dirname(__file__), "Hitscan_Targets.png"
         )
 
-
+        self.image = pygame.image.load(image_path).convert_alpha()
+        self.image = pygame.transform.scale(self.image, (80, 80))
+        
         self.x = x
         self.y = y
         self.size = self.max_size
