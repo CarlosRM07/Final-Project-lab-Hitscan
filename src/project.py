@@ -178,6 +178,9 @@ def main():
             game_time.draw(screen)
         
         else:
+            logo_rect = logo.get_rect(center=(960, 150))
+            screen.blit(logo, logo_rect)
+            
             pygame.draw.rect(screen, (114, 47, 55), restart_button)
             
             game_over_font = pygame.font.Font("fonts/BlackOpsOne-Regular.ttf", 100)
