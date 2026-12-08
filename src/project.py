@@ -122,7 +122,8 @@ class Time():
 def main():
     pygame.init()
     pygame.display.set_caption("Hitscan")
-
+    pygame.mouse.set_cursor(pygame.cursors.broken_x)
+    
     resolution = (1920, 1080)
     screen = pygame.display.set_mode(resolution)
     aim = Aim(resolution)
