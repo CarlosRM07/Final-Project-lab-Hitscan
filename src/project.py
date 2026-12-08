@@ -126,6 +126,13 @@ def main():
 
     resolution = (1920, 1080)
     screen = pygame.display.set_mode(resolution)
+
+    logo_path = os.path.join(
+        os.path.dirname(__file__), "Hitscan_Logo_BW.png"
+    )
+    logo = pygame.image.load(logo_path).convert_alpha()
+    logo = pygame.transform.scale(logo, (180, 180))
+
     aim = Aim(resolution)
     score = Score()
     game_time = Time(60)
