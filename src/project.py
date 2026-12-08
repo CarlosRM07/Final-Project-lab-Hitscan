@@ -2,6 +2,7 @@ import pygame
 import random
 import time
 import math
+import os
 
 class Target():
     
@@ -9,6 +10,10 @@ class Target():
         self.max_size = 30
         self.color = "red"
         self.second_color  = "white"
+        image_path = os.path.join(
+            os.path.dirname(__file__), "Hitscan_Targets.png"
+        )
+
 
         self.x = x
         self.y = y
@@ -123,7 +128,7 @@ def main():
     pygame.init()
     pygame.display.set_caption("Hitscan")
     pygame.mouse.set_cursor(pygame.cursors.broken_x)
-    
+
     resolution = (1920, 1080)
     screen = pygame.display.set_mode(resolution)
     aim = Aim(resolution)
