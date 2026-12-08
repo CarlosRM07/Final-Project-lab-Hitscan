@@ -203,6 +203,7 @@ def main():
             screen.blit(game_over_text, (650,350))
 
         pygame.display.flip()
+    
     pygame.quit()
 
 if __name__ == "__main__":
