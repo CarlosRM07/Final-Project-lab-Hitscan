@@ -1,7 +1,11 @@
 # Final Project: Hitscan
 
 ## Repository
-[<Link to my project's public GitHub repository>](https://github.com/CarlosRM07/Final-Project-lab-Hitscan.git)
+- [<Link to my project's public GitHub repository>](https://github.com/CarlosRM07/Final-Project-lab-Hitscan.git)
+- VideoGuidingTutorial:(https://www.youtube.com/watch?v=s5r97DdKuKc&list=WL)
+- PygameCursor:(https://www.pygame.org/docs/ref/cursors.html)
+
+
 
 ## Description
 My final project for the class I have decided for it to be a interactive game based on aim with your mouse, where you will be able to shoot randomized objects that will be appearing around the screen. This project is relevant to arts and media because shooter games have been in gaming history for a long time, and I will be attempting to implement some of my drawings into the character and maybe some of the targets as well.
