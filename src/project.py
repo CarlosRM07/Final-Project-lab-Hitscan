@@ -16,7 +16,7 @@ class Target():
 
         self.image = pygame.image.load(image_path).convert_alpha()
         self.image = pygame.transform.scale(self.image, (80, 80))
-        
+
         self.x = x
         self.y = y
         self.size = self.max_size
@@ -26,17 +26,10 @@ class Target():
         return dis <= self.size
 
     def draw(self, screen):
-        pygame.draw.circle(screen, self.color,
-                           (self.x, self.y), self.size)
+        rect = self.image.get_rect(center=(self.x, self.y))
+        screen.blit(self.image, rect)
 
-        pygame.draw.circle(screen, self.second_color,
-                           (self.x, self.y), self.size * 0.8)
 
-        pygame.draw.circle(screen, self.color,
-                           (self.x, self.y), self.size * 0.6)
-
-        pygame.draw.circle(screen, self.second_color,
-                           (self.x, self.y), self.size * 0.4)
 
 class Aim():
     def __init__(self, screen_res):
